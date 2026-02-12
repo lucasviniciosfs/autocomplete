@@ -7,7 +7,7 @@ export class UserService {
   private http = inject(HttpClient);
   
   searchUsers(query: string): Observable<User[]> {
-    return this.http.get<User[]>(`/api/users?q=${query}`);
+    return this.http.get<User[]>(`http://localhost:3000/users?q=${query}`);
   }
 }
 
